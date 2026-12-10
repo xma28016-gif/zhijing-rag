@@ -2,6 +2,42 @@
 
 知境是一个可自行部署的知识库问答中台。它把文档导入、解析与分块预览、混合检索、带引用的问答，以及运行日志和评测集放在同一套界面里。适合搭建产品手册、企业制度、客服规则等资料的问答助手，也适合调试一条完整的 RAG 链路。
 
+## 界面与操作演示
+
+以下为本机测试环境的真实界面录制，录制日期为 **2026 年 11 月 24 日**。
+
+<p><a href="./docs/showcase/tour.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./docs/showcase/poster.webp?v=rag-ui-v1" /><img width="1000" src="./docs/showcase/tour.gif?v=rag-ui-v1" alt="RAG 中台页面导览：工作台、知识库、文档与分块、助手、日志及引用" /></picture></a></p>
+
+工作台 → 知识库 → 文档与分块 → 助手 → 运行日志 → 回答、引用与执行实录。
+
+<details>
+<summary><strong>展开六张界面截图（点击图片可放大）</strong></summary>
+
+**工作台概览 / 知识库管理**
+
+<p>
+  <a href="./docs/showcase/overview.webp"><img width="49%" src="./docs/showcase/overview.webp?v=rag-ui-v1" alt="工作台概览：查看知识资产、构建任务与问答趋势。" /></a>
+  <a href="./docs/showcase/knowledge.webp"><img width="49%" src="./docs/showcase/knowledge.webp?v=rag-ui-v1" alt="知识库管理：进入知识库，查看文档和知识分块数量。" /></a>
+</p>
+
+**文档分块预览 / 知识库助手**
+
+<p>
+  <a href="./docs/showcase/chunks.webp"><img width="49%" src="./docs/showcase/chunks.webp?v=rag-ui-v1" alt="文档分块预览：检查分块正文、文件版本与原始页码。" /></a>
+  <a href="./docs/showcase/assistants.webp"><img width="49%" src="./docs/showcase/assistants.webp?v=rag-ui-v1" alt="知识库助手：查看已发布助手绑定的知识库、模型及回答规则。" /></a>
+</p>
+
+**运行日志 / 引用与执行实录**
+
+<p>
+  <a href="./docs/showcase/logs.webp"><img width="49%" src="./docs/showcase/logs.webp?v=rag-ui-v1" alt="运行日志：查看已有问答的状态、用量与耗时。" /></a>
+  <a href="./docs/showcase/trace.webp"><img width="49%" src="./docs/showcase/trace.webp?v=rag-ui-v1" alt="引用与执行实录：追溯引用文件及检索、重排、生成步骤。" /></a>
+</p>
+
+</details>
+
+[截图与录制说明](./docs/showcase/README.md)
+
 ## 功能
 
 | 模块 | 能做什么 |
